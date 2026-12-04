@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillBridge - Student Skill Exchange System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  <header class="header">
+    <h2 class="logo">SkillBridge</h2>
+    <div class="nav">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#explore" class="nav-link">Explore Skills</a>
+      <a href="#add-skill" class="nav-link">Add Skill</a>
+      <a href="#requests" class="nav-link">My Requests</a>
+    </div>
+  </header>
+
+
+  <section id="home" class="hero">
+    <h1>Learn Together. Share Your Skills.</h1>
+    <p>SkillBridge is a Student Skill Exchange System where college students share skills they know and learn new skills
+      from fellow students.</p>
+    <a href="#explore" class="btn">Explore Skills</a>
+    <img src="images/hero.jpg" alt="Students sharing skills" class="hero-img">
+  </section>
+
+
+  <section id="explore" class="section">
+    <h2>Explore Skills</h2>
+    <input type="text" id="searchInput" class="search-box" placeholder="Search skills (e.g. HTML, Python)...">
+    <p id="requestMessage" class="message"></p>
+
+    <div id="skillCards" class="cards">
+      <div class="card">
+        <img src="images/html.jpg" alt="HTML" class="card-img">
+        <h3>HTML</h3>
+        <p><strong>Student:</strong> Aarav Sharma</p>
+        <p>Learn basic HTML tags, forms, and how to create simple web pages.</p>
+        <button class="btn request-btn">Request to Learn</button>
+      </div>
+
+      <div class="card">
+        <img src="images/python.jpg" alt="Python" class="card-img">
+        <h3>Python</h3>
+        <p><strong>Student:</strong> Priya Verma</p>
+        <p>Learn variables, loops, and simple functions for beginner coding.</p>
+        <button class="btn request-btn">Request to Learn</button>
+      </div>
+
+      <div class="card">
+        <img src="images/design.jpg" alt="Graphic Designing" class="card-img">
+        <h3>Graphic Designing</h3>
+        <p><strong>Student:</strong> Rohan Mehta</p>
+        <p>Create clean posters, banners, and slides for college events.</p>
+        <button class="btn request-btn">Request to Learn</button>
+      </div>
+
+      <div class="card">
+        <img src="images/math.jpg" alt="Mathematics" class="card-img">
+        <h3>Mathematics</h3>
+        <p><strong>Student:</strong> Sneha Nair</p>
+        <p>Get help with calculus, matrices, and first-year engineering math.</p>
+        <button class="btn request-btn">Request to Learn</button>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="add-skill" class="section light-bg">
+    <h2>Add Your Skill</h2>
+    <form id="skillForm" class="form-box">
+      <input type="text" id="studentName" class="input-field" placeholder="Student Name" required>
+      <input type="text" id="skillName" class="input-field" placeholder="Skill Name" required>
+      <input type="text" id="skillDesc" class="input-field" placeholder="Short Description" required>
+      <button type="submit" class="btn">Add Skill</button>
+    </form>
+  </section>
+
+
+  <section id="requests" class="section">
+    <h2>My Requests</h2>
+    <div id="requestList" class="requests">
+      <div class="request-item">
+        <p><strong>Python</strong> - Mentor: Priya Verma</p>
+        <div class="request-actions">
+          <span class="status accepted">Accepted</span>
+          <button class="small-btn remove-btn">Remove</button>
+        </div>
+      </div>
+      <div class="request-item">
+        <p><strong>Graphic Designing</strong> - Mentor: Rohan Mehta</p>
+        <div class="request-actions">
+          <span class="status pending">Pending</span>
+          <button class="small-btn accept-btn">Accept</button>
+          <button class="small-btn remove-btn">Remove</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <p>&copy; 2026 SkillBridge - Student Skill Exchange System</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
