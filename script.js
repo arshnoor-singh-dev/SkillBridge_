@@ -37,7 +37,7 @@ skillForm.addEventListener("submit", function (event) {
   newCard.className = "card";
 
   const img = document.createElement("img");
-  img.src = "images/hero.jpg";
+  img.src = "hero.jpg";
   img.alt = skill;
   img.className = "card-img";
 
